@@ -35,6 +35,7 @@ try:
     title_font = ImageFont.truetype(font_path, title_size)
 except IOError:
     font = ImageFont.load_default()
+    title_font = ImageFont.load_default()
 
 # Calculate space needed for text
 sample_text = "Sample"
